@@ -1,0 +1,13 @@
+Author: DSAirPlay
+Version:
+    Major: 0
+    Minor: 2
+    Revision: 0
+Targets:
+Title: DSAirPlay
+Summary: Experimental gameplay video sender
+Description: |
+  L + R + Down toggles capture.
+Compatibility: Any
+MemorySize: 5MiB
+UsePrivateMemory: false
